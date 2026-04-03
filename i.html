@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Dashboard | Personal AI</title>
+    <link rel="stylesheet" href="s.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <header class="fade-in">
+            <div id="time">00:00:00</div>
+            <div id="greeting">Xush kelibsiz!</div>
+        </header>
+
+        <main class="grid-layout">
+            <section class="card weather-card">
+                <div id="location">Aniqlanmoqda...</div>
+                <div class="weather-info">
+                    <span id="temp">13°C</span>
+                    <img id="weather-icon" src="" alt="">
+                </div>
+                <div id="weather-desc">Havo holati</div>
+            </section>
+
+            <section class="card quote-card">
+                <p id="quote">"Yuklanmoqda..."</p>
+                <small id="author"></small>
+            </section>
+
+            
+            <section class="card news-card">
+                <h3><i class="fa-solid fa-newspaper"></i> So'nggi yangiliklar</h3>
+                <div id="news-container">
+                    <div class="loader"></div>
+                </div>
+            </section>
+
+                
+        </main>
+    </div>
+    <script src="s.js"></script>
+</body>
+</html>

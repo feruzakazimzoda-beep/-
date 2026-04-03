@@ -1,0 +1,76 @@
+:root {
+    --glass: rgba(255, 255, 255, 0.1);
+    --blur: blur(10px);
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: #2c3e50; /* Default background */
+    background-size: cover;
+    background-position: center;
+    transition: background 1s ease;
+}
+
+.overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#time {
+    font-size: 5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+#greeting {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+}
+
+.card {
+    background: var(--glass);
+    backdrop-filter: var(--blur);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.weather-card { text-align: center; }
+.weather-info { font-size: 2.5rem; margin: 15px 0; }
+
+.news-card { grid-row: span 2; max-height: 400px; overflow-y: auto; }
+
+.news-item {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.news-item a { color: #3498db; text-decoration: none; font-size: 0.9rem; }
+
+/* Animatsiya */
+.fade-in { animation: fadeIn 2s ease-in; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
